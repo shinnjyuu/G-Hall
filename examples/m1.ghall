@@ -1,0 +1,27 @@
+ghall 1
+audio rate=48000 seed=42 tail_ms=4000
+score bpm=96 meter=4/4 bars=4
+
+mat wood abs=0.12,0.18,0.28 scatter=0.15
+mat gold abs=0.18,0.295,0.40 scatter=0.35
+mat panel abs=0.30,0.54,0.72 scatter=0.10
+room hall size=19.1,17.75,48.9 wall=gold floor=wood ceiling=gold visual=golden_hall_v1
+room studio size=6,3.5,8 wall=panel floor=wood ceiling=panel
+
+inst harp model=pluck pos=0,1.2,-1.5 rot=180,0,0 pick=0.22 decay_s=2.8 damp=0.18 gain_db=-12 visual=harp_v1
+mic near model=xy pos=0,1.2,-0.5 rot=0,0,0 visual=xy_pair_v1
+mic mid model=xy pos=0,1.2,0.5 rot=0,0,0
+mic far model=xy pos=0,1.2,2.5 rot=0,0,0
+
+voice lead inst=harp vel=0.78
+voice bass inst=harp vel=0.55
+bar lead 1 | C4:q@0.8 E4:q G4:q C5:q |
+bar lead 2 | A4:h G4:q E4:q |
+bar lead 3 | F4:e G4:e A4:q G4:q D4:q |
+bar lead 4 | [C4,E4,G4]:h. R:q |
+bar bass 1 | C3:h G3:h |
+bar bass 2 | A2:h E3:h |
+bar bass 3 | F2:h G2:h |
+bar bass 4 | C3:h R:h |
+
+batch rooms=hall,studio mics=near,mid,far

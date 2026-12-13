@@ -1,0 +1,6 @@
+{
+  "enabled_classes": [
+    "AudioStream", "AudioStreamPlayback", "AudioFrame", "AudioServer", "Node",
+    "Engine", "OS", "ProjectSettings", "SceneTree"
+  ]
+}

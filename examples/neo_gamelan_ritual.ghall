@@ -1,0 +1,413 @@
+// 新东京·甘美兰仪式组曲   |   Neo Tokyo — Rite of the Tides
+// Original score for six interlocking bronze desks, three bamboo racks,
+// three drums and two hanging gongs. Four cycles of unequal weight.
+// 01–04  Awakening     05–08  Countercurrent     09  Decay
+// 10–16  Bronze tide   17     Silence            18–24  Procession
+ghall 1
+audio rate=48000 seed=27195 tail_ms=7000
+score bpm=120 meter=4/4 bars=24
+performance mode=live seed=367 style=lyrical
+
+mat wood abs=0.12,0.18,0.28 scatter=0.15
+mat gold abs=0.18,0.29114,0.40 scatter=0.15
+room hall size=19.1,17.75,48.9 wall=gold floor=wood ceiling=gold visual=golden_hall_v1
+
+inst ember model=gamelan pos=-1.24,1.53,-13.58 rot=173,0,0 mallet=0.73 decay_s=0.87 damp=0.58 ombak_hz=5.8 gain_db=-4.9 visual=gamelan_saron_v1
+inst spark model=gamelan pos=1.24,1.53,-13.58 rot=-173,0,0 mallet=0.76 decay_s=0.86 damp=0.6 ombak_hz=6.3 gain_db=-4.9 visual=gamelan_saron_v1
+inst east model=gamelan pos=-3.28,1.53,-13.95 rot=162,0,0 mallet=0.81 decay_s=1.06 damp=0.48 ombak_hz=6.4 gain_db=-4 visual=gamelan_saron_v1
+inst west model=gamelan pos=3.28,1.53,-13.95 rot=-162,0,0 mallet=0.79 decay_s=1.09 damp=0.5 ombak_hz=5.9 gain_db=-4 visual=gamelan_saron_v1
+inst tide model=gamelan pos=-5.28,1.53,-14.62 rot=151,0,0 mallet=0.68 decay_s=1.43 damp=0.43 ombak_hz=5.2 gain_db=-5.1 visual=gamelan_saron_v1
+inst foam model=gamelan pos=5.28,1.53,-14.62 rot=-151,0,0 mallet=0.61 decay_s=1.5 damp=0.42 ombak_hz=4.6 gain_db=-5 visual=gamelan_saron_v1
+inst root model=jegog pos=0,1.53,-15.58 rot=180,0,0 mallet=0.4 decay_s=1.93 damp=0.34 gain_db=-7.4 visual=bamboo_jegog_v1
+inst reed model=jegog pos=-2.64,1.53,-15.83 rot=165,0,0 mallet=0.68 decay_s=1.23 damp=0.42 gain_db=-6.2 visual=bamboo_jegog_v1
+inst husk model=jegog pos=2.64,1.53,-15.83 rot=-165,0,0 mallet=0.71 decay_s=1.32 damp=0.32 gain_db=-7.2 visual=bamboo_jegog_v1
+inst heart model=taiko pos=0,1.53,-18.51 rot=180,0,0 mallet=0.65 rim=0.1 decay_s=1.37 damp=0.36 gain_db=-6.3 visual=taiko_drum_v1
+inst hide model=taiko pos=-2.42,1.53,-18.62 rot=167,0,0 mallet=0.88 rim=0.48 decay_s=0.89 damp=0.29 gain_db=-4.3 visual=taiko_drum_v1
+inst rim model=taiko pos=2.42,1.53,-18.62 rot=-167,0,0 mallet=0.84 rim=0.81 decay_s=0.74 damp=0.24 gain_db=-3.2 visual=taiko_drum_v1
+inst deep model=gong pos=-4.94,2.095,-18.21 rot=153,0,0 mallet=0.38 decay_s=11.8 damp=0.16 gain_db=-1.75 visual=ceremonial_gong_v1
+inst sky model=gong pos=4.94,2.095,-18.21 rot=-153,0,0 mallet=0.45 decay_s=9.4 damp=0.23 gain_db=-5.2 visual=ceremonial_gong_v1
+mic near model=xy pos=0,1.86,-9.52 rot=0,0,0 visual=mic_xy_v1
+mic mid model=xy pos=0,1.74,-6.65 rot=0,0,0 visual=mic_xy_v1
+mic far model=xy pos=0,2.2,10.4 rot=0,0,0 visual=mic_xy_v1
+
+conductor maestro pos=0,0.645,-11.98 rot=180,0,0 visual=concert_conductor_v1
+player suri inst=ember visual=concert_malletist_v1
+player ilo inst=spark visual=concert_malletist_v1
+player adi inst=east visual=concert_malletist_v1
+player lila inst=west visual=concert_malletist_v1
+player mara inst=tide visual=concert_malletist_v1
+player putu inst=foam visual=concert_malletist_v1
+player kei inst=root visual=concert_malletist_v1
+player agus inst=reed visual=concert_malletist_v1
+player dara inst=husk visual=concert_malletist_v1
+player jun inst=heart visual=concert_malletist_v1
+player aki inst=hide visual=concert_malletist_v1
+player nao inst=rim visual=concert_malletist_v1
+player wira inst=deep visual=concert_percussionist_v1
+player arya inst=sky visual=concert_percussionist_v1
+
+voice line_ember inst=ember vel=0.68
+bar line_ember 1 | R:w |
+bar line_ember 2 | R:w |
+bar line_ember 3 | R:e. Eb5:s@0.71 R:h Eb5:s@0.58 R:e. |
+bar line_ember 4 | R:q. Eb5:s@0.77 F#5:s@0.65 R:e D5:s@0.70 R:q R:s |
+bar line_ember 5 | R:s A5:s@0.58 R:e F#5:s@0.62 Eb5:s@0.58 A5:s@0.68 R:q A5:s@0.62 D5:s@0.63 Eb5:s@0.75 R:s D5:s@0.54 |
+bar line_ember 6 | R:e Eb5:s@0.56 D5:s@0.68 Eb5:s@0.55 R:s D5:s@0.76 R:e A5:s@0.63 Eb5:s@0.73 D5:s@0.55 R:s Eb5:s@0.70 R:e |
+bar line_ember 7 | Bb5:s@0.74 A5:s@0.63 F#5:s@0.67 R:s A5:s@0.69 R:e D5:s@0.58 A5:s@0.58 D5:s@0.60 R:s F#5:s@0.68 R:e D5:s@0.65 Eb5:s@0.61 |
+bar line_ember 8 | A5:s@0.92 R:s D5:s@0.67 R:e F#5:s@0.67 R:s D5:s@0.75 R:s A4:s@0.75 R:q. |
+bar line_ember 9 | R:w |
+bar line_ember 10 | R:q R:s Eb5:s@0.43 R:q. F#5:s@0.43 R:e Bb5:s@0.47 |
+bar line_ember 11 | A5:s@0.65 D5:s@0.53 R:s F#5:s@0.74 R:e F#5:s@0.72 D5:s@0.55 Eb5:s@0.52 R:s A4:s@0.67 R:e F#5:s@0.76 Eb5:s@0.61 A5:s@0.57 |
+bar line_ember 12 | R:s Eb5:s@0.67 R:e Eb5:s@0.57 A5:s@0.57 F#5:s@0.75 R:s F#5:s@0.68 R:e Eb5:s@0.63 D6:s@0.59 A4:s@0.71 R:e |
+bar line_ember 13 | R:e Eb5:s@0.69 D6:s@0.90 A5:s@0.77 R:s Bb5:s@0.91 R:e D6:s@0.64 A5:s@0.82 F#5:s@0.70 R:s D5:s@0.94 R:e |
+bar line_ember 14 | Bb5:s@0.90 F#5:s@0.74 Eb5:s@0.70 R:s Eb5:s@0.62 R:e A4:s@0.68 Bb5:s@0.72 F#5:s@0.74 R:s D5:s@0.69 R:e D5:s@0.62 F#5:s@0.65 |
+bar line_ember 15 | A5:s@0.84 R:s D5:s@0.69 R:e A5:s@0.80 D6:s@0.95 Eb5:s@0.74 R:s A5:s@0.66 R:e D6:s@0.75 A4:s@0.96 A5:s@0.80 R:s |
+bar line_ember 16 | F#5:s@0.96 R:e A5:s@0.90 A5:s@0.68 R:h R:e. |
+bar line_ember 17 | R:w |
+bar line_ember 18 | F#5:s@0.74 R:q. Eb5:s@0.54 A5:s@0.58 R:q A5:s@0.67 Eb5:s@0.52 D6:s@0.52 |
+bar line_ember 19 | R:s Eb5:s@0.60 R:e F#5:s@0.68 D5:s@0.71 Eb5:s@0.87 R:s A4:s@0.65 R:e Eb5:s@0.61 F#5:s@0.64 Eb5:s@0.84 R:s A5:s@0.72 |
+bar line_ember 20 | R:e A4:s@0.74 A5:s@0.87 F#5:s@0.67 R:s A5:s@0.77 R:e F#5:s@0.72 A5:s@0.90 Eb5:s@0.74 R:s Eb5:s@0.81 R:e |
+bar line_ember 21 | D5:s@0.88 A5:s@0.67 D5:s@0.66 R:s Eb5:s@0.73 R:e F#5:s@0.79 A5:s@0.75 Eb5:s@0.70 R:s A4:s@0.66 R:e Eb5:s@0.79 A5:s@0.80 |
+bar line_ember 22 | Bb5:s@0.91 R:s A5:s@0.80 R:e A5:s@0.69 Eb5:s@0.83 D5:s@0.67 R:s A5:s@0.75 R:e A5:s@0.77 A5:s@0.90 F#5:s@0.68 R:s |
+bar line_ember 23 | A5:s@0.84 R:e. Eb5:s@0.67 R:e Eb5:s@0.75 R:e. A4:s@0.62 R:q |
+bar line_ember 24 | R:w |
+
+voice line_spark inst=spark vel=0.68
+bar line_spark 1 | R:w |
+bar line_spark 2 | R:w |
+bar line_spark 3 | R:q A5:s@0.51 R:q. D5:s@0.57 R:q |
+bar line_spark 4 | R:q R:s A5:s@0.64 R:h R:e |
+bar line_spark 5 | D5:s@0.73 R:s Eb5:s@0.63 D5:s@0.74 R:e. D5:s@0.54 R:s F#5:s@0.61 Eb5:s@0.76 R:e. A4:s@0.53 R:s |
+bar line_spark 6 | A5:s@0.72 F#5:s@0.55 R:e. A5:s@0.64 R:s A4:s@0.65 Bb5:s@0.61 R:e. F#5:s@0.57 R:s D5:s@0.64 A5:s@0.66 |
+bar line_spark 7 | R:e. Eb5:s@0.83 R:s Eb5:s@0.60 F#5:s@0.72 R:e. A4:s@0.84 R:s A5:s@0.67 Eb5:s@0.78 R:e |
+bar line_spark 8 | R:s Eb5:s@0.66 R:s Eb5:s@0.81 A5:s@0.68 R:h R:e. |
+bar line_spark 9 | R:w |
+bar line_spark 10 | R:q. R:s A5:s@0.51 R:e. D5:s@0.42 R:q |
+bar line_spark 11 | R:q Eb5:s@0.60 A5:s@0.57 R:e. D5:s@0.56 R:s A5:s@0.62 R:q |
+bar line_spark 12 | Bb5:s@0.81 R:s D5:s@0.58 A5:s@0.71 R:e. D5:s@0.69 R:s Bb5:s@0.65 A5:s@0.75 R:q R:s |
+bar line_spark 13 | D5:s@0.83 A5:s@0.71 R:e. F#5:s@0.73 R:s Eb5:s@0.65 A5:s@0.64 R:e. Eb5:s@0.78 R:s Eb5:s@0.71 A5:s@0.67 |
+bar line_spark 14 | R:e. A5:s@0.77 R:s A5:s@0.65 D6:s@0.86 R:e. Eb5:s@0.83 R:s A5:s@0.61 Eb5:s@0.78 R:e |
+bar line_spark 15 | R:s Bb5:s@0.71 R:s F#5:s@0.96 Eb5:s@0.80 R:e. Bb5:s@0.66 R:s Eb5:s@0.89 F#5:s@0.77 R:e. Eb5:s@0.71 |
+bar line_spark 16 | R:s Eb5:s@0.76 D5:s@0.71 R:e. Eb5:s@0.90 R:s D5:s@0.80 R:q. R:s |
+bar line_spark 17 | R:w |
+bar line_spark 18 | R:e Eb5:s@0.57 R:e Bb5:s@0.52 R:q. D6:s@0.53 R:e. |
+bar line_spark 19 | A5:s@0.75 R:s Bb5:s@0.65 A5:s@0.85 R:e. D5:s@0.64 R:s A5:s@0.60 D6:s@0.77 R:e. D5:s@0.71 R:s |
+bar line_spark 20 | Bb5:s@0.90 Eb5:s@0.73 R:e. Eb5:s@0.62 R:s D5:s@0.69 D5:s@0.73 R:e. Bb5:s@0.64 R:s A4:s@0.62 D6:s@0.66 |
+bar line_spark 21 | R:e. A5:s@0.92 R:s Bb5:s@0.80 A5:s@0.94 R:e. D6:s@0.84 R:s D6:s@0.76 F#5:s@0.97 R:e |
+bar line_spark 22 | R:s F#5:s@0.80 R:s D6:s@0.89 Eb5:s@0.68 R:e. Bb5:s@0.77 R:s Eb5:s@0.96 D5:s@0.76 R:e. Eb5:s@0.69 |
+bar line_spark 23 | R:s D5:s@0.62 A5:s@0.64 R:e. F#5:s@0.90 R:s D5:s@0.66 R:q D5:s@0.90 R:e |
+bar line_spark 24 | D5:s@0.95 R:h. R:e. |
+
+voice line_east inst=east vel=0.68
+bar line_east 1 | R:w |
+bar line_east 2 | R:q R:s D5:s@0.58 R:h R:e |
+bar line_east 3 | R:q R:s Bb4:s@0.61 R:e Eb4:s@0.70 R:q. R:s |
+bar line_east 4 | Bb4:s@0.67 R:e D4:s@0.62 R:q R:s A4:s@0.54 D4:s@0.56 R:q R:s |
+bar line_east 5 | A4:s@0.77 R:e Bb4:s@0.55 R:s D4:s@0.66 R:h D4:s@0.53 R:s |
+bar line_east 6 | R:e D4:s@0.58 R:e Bb4:s@0.79 R:q R:s Eb4:s@0.58 R:s D4:s@0.65 R:e |
+bar line_east 7 | Bb4:s@0.84 R:q R:s D4:s@0.59 R:h R:s |
+bar line_east 8 | Eb4:s@0.81 R:h. R:e. |
+bar line_east 9 | R:w |
+bar line_east 10 | R:e. A4:s@0.46 R:e D4:s@0.51 R:e. Bb4:s@0.42 R:s A4:s@0.57 Eb4:s@0.49 R:e |
+bar line_east 11 | R:e. Bb4:s@0.59 R:s A4:s@0.66 R:e D5:s@0.70 R:e. Eb4:s@0.71 R:e A4:s@0.52 |
+bar line_east 12 | R:q R:s Bb4:s@0.82 R:e Eb4:s@0.78 R:q. R:s |
+bar line_east 13 | A4:s@0.89 D4:s@0.77 R:s Bb4:s@0.75 R:e. D4:s@0.65 R:e Eb4:s@0.77 R:q R:s |
+bar line_east 14 | Bb4:s@0.83 R:s Eb4:s@0.61 A4:s@0.63 R:s D4:s@0.87 R:e. A4:s@0.66 R:e Eb4:s@0.80 R:s Bb4:s@0.72 R:s |
+bar line_east 15 | R:q R:s D5:s@0.87 R:q R:s D5:s@0.80 R:q |
+bar line_east 16 | A4:s@0.91 R:q R:s Bb4:s@0.79 R:h R:s |
+bar line_east 17 | R:w |
+bar line_east 18 | R:s Bb4:s@0.55 R:e Eb4:s@0.54 R:e. A4:s@0.75 R:s D5:s@0.54 Bb4:s@0.52 R:s D4:s@0.54 R:e |
+bar line_east 19 | R:e. D4:s@0.72 A4:s@0.70 R:s D5:s@0.62 R:e. A4:s@0.68 R:e Bb4:s@0.70 R:s D5:s@0.61 |
+bar line_east 20 | R:e. Bb4:s@0.61 R:e Eb4:s@0.71 R:s D5:s@0.90 R:e. Eb4:s@0.77 R:e Bb4:s@0.72 |
+bar line_east 21 | R:s Eb4:s@0.72 R:e. D5:s@0.93 R:s A4:s@0.67 R:q. D4:s@0.75 R:s |
+bar line_east 22 | Bb4:s@0.96 D4:s@0.75 R:s A4:s@0.67 R:e. D4:s@0.78 R:s Bb4:s@0.78 A4:s@0.74 R:s Eb4:s@0.83 R:e. |
+bar line_east 23 | A4:s@0.79 R:h R:e Eb4:s@0.72 R:q |
+bar line_east 24 | R:w |
+
+voice line_west inst=west vel=0.68
+bar line_west 1 | R:w |
+bar line_west 2 | R:h R:e A4:s@0.47 Eb4:s@0.49 R:q |
+bar line_west 3 | R:e A4:s@0.49 R:q. D4:s@0.55 R:e. Eb4:s@0.51 R:e |
+bar line_west 4 | R:e A4:s@0.63 R:e. Eb4:s@0.56 R:h R:s |
+bar line_west 5 | R:q. Eb4:s@0.60 R:s A4:s@0.76 R:s Bb4:s@0.57 R:e A4:s@0.54 R:e |
+bar line_west 6 | Eb4:s@0.69 R:q R:s A4:s@0.58 R:e D5:s@0.56 R:q R:s A4:s@0.57 |
+bar line_west 7 | R:e A4:s@0.61 Bb4:s@0.58 R:q Eb4:s@0.84 R:e A4:s@0.60 D4:s@0.72 R:s D5:s@0.61 R:s |
+bar line_west 8 | R:e. Bb4:s@0.76 A4:s@0.77 R:e D4:s@0.66 R:h |
+bar line_west 9 | R:w |
+bar line_west 10 | R:h R:s D5:s@0.42 R:q. |
+bar line_west 11 | Eb4:s@0.76 R:h Bb4:s@0.62 R:s D4:s@0.57 R:s Bb4:s@0.52 R:e |
+bar line_west 12 | D5:s@0.71 R:s A4:s@0.61 R:e. D4:s@0.66 R:q A4:s@0.62 Eb4:s@0.81 R:e. |
+bar line_west 13 | R:q A4:s@0.65 R:s D5:s@0.67 R:s A4:s@0.92 R:e Bb4:s@0.72 R:s A4:s@0.64 D4:s@0.64 R:s |
+bar line_west 14 | R:q Bb4:s@0.73 R:e D5:s@0.69 R:e D4:s@0.62 R:q A4:s@0.72 |
+bar line_west 15 | D4:s@0.96 Eb4:s@0.80 R:s A4:s@0.73 R:e Bb4:s@0.67 R:s A4:s@0.93 Eb4:s@0.79 R:e D4:s@0.89 R:e Eb4:s@0.68 |
+bar line_west 16 | R:e D4:s@0.68 Eb4:s@0.72 R:q D4:s@0.88 R:q. R:s |
+bar line_west 17 | R:w |
+bar line_west 18 | A4:s@0.67 R:e D4:s@0.55 R:h R:e A4:s@0.62 R:s |
+bar line_west 19 | Bb4:s@0.84 R:s Eb4:s@0.72 R:q Bb4:s@0.61 R:e. Eb4:s@0.71 R:e D4:s@0.60 R:s |
+bar line_west 20 | D4:s@0.82 R:e. A4:s@0.68 R:q D4:s@0.65 R:s A4:s@0.62 R:q |
+bar line_west 21 | A4:s@0.91 R:e Bb4:s@0.78 R:e D4:s@0.66 R:e Bb4:s@0.75 R:s Eb4:s@0.80 A4:s@0.94 R:e. |
+bar line_west 22 | R:q Eb4:s@0.71 R:s D5:s@0.79 R:q. D5:s@0.72 Bb4:s@0.77 A4:s@0.80 |
+bar line_west 23 | R:s D4:s@0.72 R:e Eb4:s@0.71 R:s Bb4:s@0.63 A4:s@0.62 D4:s@0.81 R:q D4:s@0.70 R:e |
+bar line_west 24 | D4:s@0.92 R:h. R:e. |
+
+voice line_tide inst=tide vel=0.68
+bar line_tide 1 | D3:s@0.55 R:h. R:e. |
+bar line_tide 2 | R:e. Eb3:s@0.46 D3:s@0.43 R:e. A3:s@0.45 R:e Bb3:s@0.58 D3:s@0.45 R:e. |
+bar line_tide 3 | D3:s@0.63 R:e Bb3:s@0.51 R:q. R:s D3:s@0.62 R:q |
+bar line_tide 4 | R:e. Eb3:s@0.62 R:q D3:s@0.58 R:q. R:s |
+bar line_tide 5 | D3:s@0.70 R:h. R:e. |
+bar line_tide 6 | R:e. Eb3:s@0.64 Bb3:s@0.61 R:e. A3:s@0.58 R:q. R:s |
+bar line_tide 7 | D3:s@0.78 R:e A3:s@0.58 R:e. Bb3:s@0.69 R:q. R:s A3:s@0.69 |
+bar line_tide 8 | Bb3:s@0.86 R:e. D3:s@0.73 R:h R:e. |
+bar line_tide 9 | R:w |
+bar line_tide 10 | R:h. Eb3:s@0.51 R:e. |
+bar line_tide 11 | D3:s@0.73 R:e Bb3:s@0.51 R:e. A3:s@0.62 R:e. Eb3:s@0.65 R:e. Bb3:s@0.61 |
+bar line_tide 12 | R:q D3:s@0.68 R:e Bb3:s@0.57 R:e. D3:s@0.82 R:q |
+bar line_tide 13 | D3:s@0.92 R:e Bb3:s@0.64 R:q D3:s@0.77 R:e A3:s@0.83 R:e. Bb3:s@0.74 |
+bar line_tide 14 | R:h R:e. A3:s@0.87 Eb3:s@0.74 R:e. |
+bar line_tide 15 | D3:s@0.96 R:e Bb3:s@0.67 A3:s@0.66 R:e Eb3:s@0.78 R:e. A3:s@0.87 R:e. D3:s@0.74 |
+bar line_tide 16 | D3:s@0.83 R:e A3:s@0.78 R:q D3:s@0.66 R:q. R:s |
+bar line_tide 17 | R:w |
+bar line_tide 18 | R:h. A3:s@0.61 R:e. |
+bar line_tide 19 | D3:s@0.87 R:e. Bb3:s@0.60 R:e Eb3:s@0.67 R:q A3:s@0.62 R:e. |
+bar line_tide 20 | R:e. Eb3:s@0.70 R:e. A3:s@0.68 R:h |
+bar line_tide 21 | D3:s@0.96 R:e Bb3:s@0.72 R:h D3:s@0.71 R:e Eb3:s@0.69 |
+bar line_tide 22 | D3:s@0.84 R:e A3:s@0.73 R:e. Eb3:s@0.75 R:e. A3:s@0.87 R:q |
+bar line_tide 23 | D3:s@0.90 R:e Eb3:s@0.69 Bb3:s@0.65 R:e A3:s@0.66 D3:s@0.71 R:q. R:s |
+bar line_tide 24 | D3:s@0.85 R:h. R:e. |
+
+voice line_foam inst=foam vel=0.68
+bar line_foam 1 | R:q. A3:s@0.59 R:e. Eb3:s@0.46 R:q R:s |
+bar line_foam 2 | R:w |
+bar line_foam 3 | R:q. A3:s@0.68 R:e Eb3:s@0.48 R:q A3:s@0.57 R:s |
+bar line_foam 4 | R:h R:s Bb3:s@0.65 R:q. |
+bar line_foam 5 | R:q. Bb3:s@0.75 R:e. A3:s@0.53 R:e Eb3:s@0.63 R:e |
+bar line_foam 6 | R:h. R:s D3:s@0.55 R:e |
+bar line_foam 7 | R:q. D3:s@0.83 R:e. Eb3:s@0.58 R:q R:s |
+bar line_foam 8 | R:h R:s D3:s@0.76 R:q. |
+bar line_foam 9 | R:w |
+bar line_foam 10 | R:e A3:s@0.51 R:e Eb3:s@0.43 D3:s@0.53 R:e Bb3:s@0.50 R:e. D3:s@0.45 R:e |
+bar line_foam 11 | R:q R:s Eb3:s@0.61 R:h R:e |
+bar line_foam 12 | R:e Eb3:s@0.69 R:q. A3:s@0.66 R:q. |
+bar line_foam 13 | R:e A3:s@0.64 R:e. Eb3:s@0.94 R:q. R:s D3:s@0.76 R:s |
+bar line_foam 14 | R:e Eb3:s@0.74 R:e A3:s@0.65 D3:s@0.78 R:e Bb3:s@0.69 R:q D3:s@0.64 R:s |
+bar line_foam 15 | R:h R:e D3:s@0.68 R:e. Eb3:s@0.76 R:s |
+bar line_foam 16 | R:e Eb3:s@0.79 R:e. Bb3:s@0.85 R:h R:s |
+bar line_foam 17 | R:w |
+bar line_foam 18 | R:e Eb3:s@0.61 R:e D3:s@0.58 Bb3:s@0.67 R:e. Eb3:s@0.59 R:e. D3:s@0.57 R:s |
+bar line_foam 19 | R:e A3:s@0.61 R:q. R:s D3:s@0.64 R:e Eb3:s@0.61 R:e |
+bar line_foam 20 | R:e D3:s@0.72 R:e. Bb3:s@0.82 R:e. Bb3:s@0.68 R:e Eb3:s@0.73 A3:s@0.69 R:s |
+bar line_foam 21 | R:e D3:s@0.70 R:e. A3:s@0.91 R:e Eb3:s@0.78 Bb3:s@0.74 R:q R:s |
+bar line_foam 22 | R:q R:s Bb3:s@0.77 R:q D3:s@0.71 R:e. Eb3:s@0.76 R:s |
+bar line_foam 23 | R:h. R:s D3:s@0.62 R:e |
+bar line_foam 24 | R:w |
+
+voice line_root inst=root vel=0.68
+bar line_root 1 | D2:s@0.59 R:h. R:e. |
+bar line_root 2 | R:w |
+bar line_root 3 | D2:s@0.66 R:h R:s A2:s@0.55 R:q R:s |
+bar line_root 4 | Bb2:s@0.74 R:q. D2:s@0.62 R:h |
+bar line_root 5 | D2:s@0.72 R:q R:s D2:s@0.60 R:q R:s A2:s@0.72 R:e. |
+bar line_root 6 | R:q Bb2:s@0.75 R:q R:s A2:s@0.62 R:q R:s |
+bar line_root 7 | D2:s@0.79 R:e D2:s@0.66 R:q A2:s@0.79 R:e. Bb2:s@0.79 R:e. |
+bar line_root 8 | D2:s@0.87 R:q R:s Bb2:s@0.73 R:e D2:s@0.73 R:q. |
+bar line_root 9 | R:w |
+bar line_root 10 | R:h R:s A2:s@0.49 R:q. |
+bar line_root 11 | D2:s@0.71 R:q. R:s D2:s@0.71 R:q A2:s@0.59 R:e |
+bar line_root 12 | Bb2:s@0.78 R:q R:s A2:s@0.65 R:e D2:s@0.65 R:q. |
+bar line_root 13 | D2:s@0.88 R:q R:s D2:s@0.74 R:q A2:s@0.74 R:e D2:s@0.74 R:s |
+bar line_root 14 | Bb2:s@0.85 R:q D2:s@0.71 R:q A2:s@0.71 R:q R:s |
+bar line_root 15 | D2:s@0.91 R:e D2:s@0.76 R:q R:s Bb2:s@0.76 R:e A2:s@0.91 R:e. |
+bar line_root 16 | D2:s@0.91 R:e Bb2:s@0.76 R:e A2:s@0.76 R:s D2:s@0.91 R:q. R:s |
+bar line_root 17 | R:w |
+bar line_root 18 | R:q. A2:s@0.59 R:q D2:s@0.59 R:q |
+bar line_root 19 | D2:s@0.82 R:q R:s D2:s@0.68 R:e Bb2:s@0.68 R:e. A2:s@0.68 R:e |
+bar line_root 20 | Bb2:s@0.85 R:e. A2:s@0.85 R:e. D2:s@0.85 R:e. A2:s@0.85 R:e. |
+bar line_root 21 | D2:s@0.91 R:q R:s Bb2:s@0.76 R:e D2:s@0.76 R:e A2:s@0.91 R:s D2:s@0.76 R:s |
+bar line_root 22 | Bb2:s@0.91 R:e D2:s@0.76 R:e. A2:s@0.76 R:q D2:s@0.91 R:e. |
+bar line_root 23 | D2:s@0.86 R:e. Bb2:s@0.86 R:e. A2:s@0.86 R:q D2:s@0.71 R:e |
+bar line_root 24 | D2:s@0.91 R:h. R:e. |
+
+voice line_reed inst=reed vel=0.68
+bar line_reed 1 | R:w |
+bar line_reed 2 | R:e. Bb3:s@0.46 R:q. D3:s@0.46 R:q R:s |
+bar line_reed 3 | R:q R:s D3:s@0.55 R:q. R:s Eb3:s@0.55 R:e |
+bar line_reed 4 | R:e Eb3:s@0.62 R:q. Bb3:s@0.62 R:q. |
+bar line_reed 5 | R:e. Bb3:s@0.60 R:q R:s Eb3:s@0.60 R:q D3:s@0.60 R:s |
+bar line_reed 6 | Eb3:s@0.75 R:q. A3:s@0.62 R:q R:s Bb3:s@0.62 R:e |
+bar line_reed 7 | R:q. Eb3:s@0.66 R:e A3:s@0.66 R:q Eb3:s@0.66 R:s |
+bar line_reed 8 | R:e. Eb3:s@0.73 R:e. D3:s@0.73 R:h |
+bar line_reed 9 | R:w |
+bar line_reed 10 | R:q R:s Eb3:s@0.49 R:h D3:s@0.49 R:s |
+bar line_reed 11 | R:e. Bb3:s@0.59 R:e D3:s@0.59 R:q Eb3:s@0.59 R:e. Bb3:s@0.59 |
+bar line_reed 12 | R:e Eb3:s@0.65 R:q D3:s@0.65 R:e. Bb3:s@0.65 R:q |
+bar line_reed 13 | R:e. Bb3:s@0.74 R:q Eb3:s@0.88 R:q A3:s@0.74 R:e |
+bar line_reed 14 | R:e A3:s@0.71 R:s Bb3:s@0.85 R:e. Eb3:s@0.85 R:q D3:s@0.71 Bb3:s@0.71 R:s |
+bar line_reed 15 | R:q R:s A3:s@0.76 R:e D3:s@0.91 R:s Eb3:s@0.76 R:e. Bb3:s@0.76 R:s |
+bar line_reed 16 | R:e A3:s@0.76 R:e. Eb3:s@0.76 R:s D3:s@0.91 R:q. R:s |
+bar line_reed 17 | R:w |
+bar line_reed 18 | R:e A3:s@0.59 R:e Bb3:s@0.59 R:e. Eb3:s@0.59 R:e. D3:s@0.59 R:e |
+bar line_reed 19 | R:e A3:s@0.68 R:s Eb3:s@0.82 R:e. A3:s@0.82 R:e D3:s@0.68 Bb3:s@0.82 R:e D3:s@0.68 |
+bar line_reed 20 | R:e. D3:s@0.71 R:e Eb3:s@0.71 R:e. A3:s@0.71 R:q D3:s@0.71 |
+bar line_reed 21 | R:e. Bb3:s@0.76 R:s A3:s@0.76 R:e Eb3:s@0.91 R:e D3:s@0.76 R:e. Bb3:s@0.76 |
+bar line_reed 22 | R:e A3:s@0.76 R:e. Bb3:s@0.76 R:e Eb3:s@0.76 R:s A3:s@0.76 R:e Eb3:s@0.76 R:s |
+bar line_reed 23 | R:e Eb3:s@0.71 R:e. Bb3:s@0.71 R:e D3:s@0.71 R:s Eb3:s@0.71 R:s D3:s@0.71 R:e |
+bar line_reed 24 | D3:s@0.91 R:h. R:e. |
+
+voice line_husk inst=husk vel=0.68
+bar line_husk 1 | R:w |
+bar line_husk 2 | R:q. R:s Eb2:s@0.46 R:q R:s A2:s@0.46 R:e |
+bar line_husk 3 | R:e Bb2:s@0.55 R:q R:s A2:s@0.66 R:q. R:s |
+bar line_husk 4 | R:q A2:s@0.74 R:h R:e. |
+bar line_husk 5 | R:e Eb2:s@0.60 R:q R:s A2:s@0.72 R:e Bb2:s@0.60 R:q |
+bar line_husk 6 | R:e A2:s@0.62 R:e D2:s@0.62 R:q Eb2:s@0.62 R:q A2:s@0.62 |
+bar line_husk 7 | R:e Bb2:s@0.66 R:e A2:s@0.66 R:q R:s D2:s@0.66 R:e. A2:s@0.66 |
+bar line_husk 8 | R:e A2:s@0.73 R:s Eb2:s@0.87 R:q D2:s@0.73 R:q. |
+bar line_husk 9 | R:w |
+bar line_husk 10 | R:e A2:s@0.49 R:q R:s Eb2:s@0.58 R:e Bb2:s@0.49 R:q |
+bar line_husk 11 | R:e A2:s@0.59 R:e Eb2:s@0.59 R:e. A2:s@0.59 R:q D2:s@0.59 R:s |
+bar line_husk 12 | R:q A2:s@0.78 R:e. Eb2:s@0.78 R:q A2:s@0.65 R:e |
+bar line_husk 13 | R:e Eb2:s@0.74 R:e A2:s@0.74 R:q D2:s@0.74 Bb2:s@0.74 R:e. Eb2:s@0.74 |
+bar line_husk 14 | Eb2:s@0.85 R:q R:s A2:s@0.71 R:e D2:s@0.71 R:e A2:s@0.85 R:e Bb2:s@0.71 |
+bar line_husk 15 | R:e Bb2:s@0.76 R:q Eb2:s@0.76 R:e. A2:s@0.76 R:e. D2:s@0.76 |
+bar line_husk 16 | R:s Bb2:s@0.76 R:s Eb2:s@0.76 R:e Bb2:s@0.76 R:s D2:s@0.91 R:q. R:s |
+bar line_husk 17 | R:w |
+bar line_husk 18 | Eb2:s@0.71 R:q. A2:s@0.59 R:e Bb2:s@0.59 R:s Eb2:s@0.71 R:e A2:s@0.59 |
+bar line_husk 19 | R:e. Bb2:s@0.68 R:s A2:s@0.68 R:q Eb2:s@0.68 R:e. Bb2:s@0.68 R:s |
+bar line_husk 20 | R:e Eb2:s@0.71 R:e A2:s@0.71 R:e. Bb2:s@0.71 R:e. Eb2:s@0.71 D2:s@0.71 R:s |
+bar line_husk 21 | R:e D2:s@0.76 R:q A2:s@0.76 R:e Eb2:s@0.76 R:e A2:s@0.76 R:e |
+bar line_husk 22 | R:q Eb2:s@0.91 R:e. A2:s@0.91 R:q Bb2:s@0.76 D2:s@0.76 R:s |
+bar line_husk 23 | R:e. A2:s@0.71 R:s Eb2:s@0.71 R:s Bb2:s@0.71 D2:s@0.86 R:q D2:s@0.71 R:e |
+bar line_husk 24 | D2:s@0.91 R:h. R:e. |
+
+voice line_heart inst=heart vel=0.68
+bar line_heart 1 | R:h C2:s@0.61 R:q. R:s |
+bar line_heart 2 | R:w |
+bar line_heart 3 | C2:s@0.69 R:h R:s C2:s@0.48 R:q R:s |
+bar line_heart 4 | C2:s@0.76 R:q. C2:s@0.76 R:h |
+bar line_heart 5 | C2:s@0.74 R:q R:s C2:s@0.52 R:e. C2:s@0.74 R:q R:s |
+bar line_heart 6 | R:q C2:s@0.77 R:q. R:s C2:s@0.77 R:e. |
+bar line_heart 7 | C2:s@0.82 R:q R:s C2:s@0.82 R:q R:s C2:s@0.57 R:e. |
+bar line_heart 8 | C2:s@0.90 R:q R:s C2:s@0.90 R:e C2:s@0.90 R:q. |
+bar line_heart 9 | R:w |
+bar line_heart 10 | R:h. C2:s@0.42 R:e. |
+bar line_heart 11 | C2:s@0.73 R:q. R:s C2:s@0.73 R:e. C2:s@0.51 R:e. |
+bar line_heart 12 | C2:s@0.81 R:q R:s C2:s@0.81 R:q C2:s@0.81 R:q |
+bar line_heart 13 | C2:s@0.91 R:q R:s C2:s@0.91 R:q R:s C2:s@0.91 R:e. |
+bar line_heart 14 | R:e. C2:s@0.87 R:q C2:s@0.87 R:q C2:s@0.87 R:e |
+bar line_heart 15 | C2:s@0.94 R:q R:s C2:s@0.94 R:e C2:s@0.94 R:q C2:s@0.66 R:s |
+bar line_heart 16 | C2:s@0.94 R:e C2:s@0.94 R:e C2:s@0.94 R:s C2:s@0.94 R:q. R:s |
+bar line_heart 17 | R:w |
+bar line_heart 18 | R:q. C2:s@0.73 R:q R:s C2:s@0.73 R:e. |
+bar line_heart 19 | C2:s@0.85 R:q R:s C2:s@0.85 R:e. C2:s@0.85 R:q R:s |
+bar line_heart 20 | C2:s@0.87 R:q C2:s@0.61 R:e C2:s@0.87 R:q C2:s@0.87 R:e |
+bar line_heart 21 | C2:s@0.94 R:q R:s C2:s@0.94 R:e C2:s@0.94 R:q C2:s@0.94 R:s |
+bar line_heart 22 | C2:s@0.94 R:e C2:s@0.94 R:q C2:s@0.94 R:e. C2:s@0.94 R:e. |
+bar line_heart 23 | C2:s@0.88 R:e. C2:s@0.88 R:e. C2:s@0.88 R:q C2:s@0.88 R:e |
+bar line_heart 24 | C2:s@0.94 R:h. R:e. |
+
+voice line_hide inst=hide vel=0.68
+bar line_hide 1 | R:w |
+bar line_hide 2 | R:h. G2:s@0.40 R:e. |
+bar line_hide 3 | R:q. G2:s@0.48 R:h R:s |
+bar line_hide 4 | R:e. G2:s@0.76 R:q G2:s@0.53 G2:s@0.53 R:q. |
+bar line_hide 5 | R:e. G2:s@0.52 R:q G2:s@0.74 R:q G2:s@0.52 R:e |
+bar line_hide 6 | G2:s@0.54 R:e G2:s@0.77 R:e. G2:s@0.54 R:e G2:s@0.77 R:e. G2:s@0.54 R:s |
+bar line_hide 7 | R:e. G2:s@0.82 R:q G2:s@0.82 R:q G2:s@0.82 R:e |
+bar line_hide 8 | R:e. G2:s@0.63 R:e G2:s@0.90 R:e G2:s@0.90 R:q. |
+bar line_hide 9 | R:w |
+bar line_hide 10 | R:e. G2:s@0.42 R:e. G2:s@0.42 R:e G2:s@0.42 R:e G2:s@0.42 R:e |
+bar line_hide 11 | R:e. G2:s@0.51 R:e G2:s@0.51 R:e G2:s@0.73 R:q R:s G2:s@0.51 |
+bar line_hide 12 | R:e G2:s@0.57 R:s G2:s@0.57 R:q G2:s@0.57 R:e. G2:s@0.81 R:e |
+bar line_hide 13 | R:e. G2:s@0.91 R:q G2:s@0.91 R:q G2:s@0.64 R:s G2:s@0.64 |
+bar line_hide 14 | G2:s@0.87 R:q G2:s@0.61 R:s G2:s@0.61 R:e G2:s@0.87 R:e. G2:s@0.61 R:s |
+bar line_hide 15 | R:e. G2:s@0.94 R:q G2:s@0.66 R:e. G2:s@0.94 R:e G2:s@0.66 |
+bar line_hide 16 | R:e G2:s@0.94 R:e. G2:s@0.94 R:s G2:s@0.94 R:q. R:s |
+bar line_hide 17 | R:w |
+bar line_hide 18 | R:e. G2:s@0.51 R:s G2:s@0.51 R:q G2:s@0.73 R:e G2:s@0.51 R:e |
+bar line_hide 19 | R:e. G2:s@0.59 R:s G2:s@0.59 R:e G2:s@0.85 R:q G2:s@0.85 R:s G2:s@0.59 |
+bar line_hide 20 | R:e G2:s@0.61 R:q G2:s@0.61 R:e G2:s@0.87 R:s G2:s@0.61 R:e G2:s@0.87 |
+bar line_hide 21 | R:e. G2:s@0.94 R:q G2:s@0.66 R:e G2:s@0.94 G2:s@0.94 R:e G2:s@0.66 |
+bar line_hide 22 | R:e G2:s@0.66 R:e G2:s@0.94 R:s G2:s@0.66 R:e G2:s@0.66 R:e G2:s@0.94 R:s G2:s@0.66 |
+bar line_hide 23 | R:e G2:s@0.88 R:e. G2:s@0.62 R:s G2:s@0.88 R:e G2:s@0.62 R:s G2:s@0.88 R:e |
+bar line_hide 24 | G2:s@0.94 R:h. R:e. |
+
+voice line_rim inst=rim vel=0.68
+bar line_rim 1 | R:w |
+bar line_rim 2 | R:w |
+bar line_rim 3 | R:h. D3:s@0.48 R:e D3:s@0.48 |
+bar line_rim 4 | R:e D3:s@0.53 R:e D3:s@0.53 R:e. D3:s@0.53 R:q. |
+bar line_rim 5 | R:q. D3:s@0.52 R:e D3:s@0.52 R:e D3:s@0.74 R:e D3:s@0.52 |
+bar line_rim 6 | R:e D3:s@0.77 R:q R:s D3:s@0.54 R:q D3:s@0.77 R:s D3:s@0.54 |
+bar line_rim 7 | R:e D3:s@0.57 R:s D3:s@0.57 R:e D3:s@0.57 R:e D3:s@0.57 R:e. D3:s@0.57 D3:s@0.57 |
+bar line_rim 8 | R:e D3:s@0.63 D3:s@0.63 D3:s@0.63 R:e D3:s@0.63 R:s D3:s@0.90 R:q. |
+bar line_rim 9 | R:w |
+bar line_rim 10 | R:e D3:s@0.42 R:e D3:s@0.42 R:e D3:s@0.42 R:e D3:s@0.42 R:e D3:s@0.42 D3:s@0.42 |
+bar line_rim 11 | R:e D3:s@0.73 R:e D3:s@0.51 R:q D3:s@0.51 R:e D3:s@0.51 D3:s@0.51 R:s |
+bar line_rim 12 | R:e. D3:s@0.57 D3:s@0.57 R:e D3:s@0.57 R:e D3:s@0.57 R:e D3:s@0.81 R:e |
+bar line_rim 13 | R:e D3:s@0.64 R:e D3:s@0.64 R:s D3:s@0.64 R:e D3:s@0.91 R:e D3:s@0.64 D3:s@0.64 R:s |
+bar line_rim 14 | R:e D3:s@0.61 R:s D3:s@0.61 R:s D3:s@0.61 R:q D3:s@0.61 D3:s@0.61 R:e D3:s@0.87 |
+bar line_rim 15 | R:e D3:s@0.66 R:e D3:s@0.66 R:s D3:s@0.66 R:e D3:s@0.66 R:e D3:s@0.94 D3:s@0.94 R:s |
+bar line_rim 16 | R:s D3:s@0.66 R:e D3:s@0.66 D3:s@0.66 D3:s@0.94 R:s D3:s@0.94 R:q. R:s |
+bar line_rim 17 | R:w |
+bar line_rim 18 | R:e D3:s@0.73 R:q R:s D3:s@0.51 R:e D3:s@0.51 R:e D3:s@0.51 D3:s@0.73 |
+bar line_rim 19 | R:e D3:s@0.59 R:s D3:s@0.59 R:e D3:s@0.85 R:e D3:s@0.59 R:s D3:s@0.59 R:s D3:s@0.59 R:s |
+bar line_rim 20 | R:e. D3:s@0.87 R:e D3:s@0.61 R:q D3:s@0.87 R:e D3:s@0.61 R:s |
+bar line_rim 21 | R:e D3:s@0.66 R:e D3:s@0.66 R:s D3:s@0.66 R:e D3:s@0.66 R:e D3:s@0.66 D3:s@0.66 R:s |
+bar line_rim 22 | D3:s@0.66 D3:s@0.66 R:e D3:s@0.66 R:s D3:s@0.66 R:e D3:s@0.66 R:s D3:s@0.66 D3:s@0.66 R:s D3:s@0.94 D3:s@0.66 |
+bar line_rim 23 | R:e D3:s@0.62 R:s D3:s@0.62 R:s D3:s@0.62 R:s D3:s@0.88 R:e D3:s@0.62 R:s D3:s@0.88 R:e |
+bar line_rim 24 | D3:s@0.94 R:h. R:e. |
+
+voice line_deep inst=deep vel=0.68
+bar line_deep 1 | D1:s@0.64 R:h. R:e. |
+bar line_deep 2 | R:w |
+bar line_deep 3 | R:w |
+bar line_deep 4 | R:w |
+bar line_deep 5 | R:w |
+bar line_deep 6 | R:w |
+bar line_deep 7 | R:w |
+bar line_deep 8 | R:h R:s D1:s@0.94 R:q. |
+bar line_deep 9 | R:w |
+bar line_deep 10 | R:w |
+bar line_deep 11 | R:w |
+bar line_deep 12 | R:w |
+bar line_deep 13 | D1:s@0.95 R:h. R:e. |
+bar line_deep 14 | R:w |
+bar line_deep 15 | R:w |
+bar line_deep 16 | R:h D1:s@0.98 R:q. R:s |
+bar line_deep 17 | R:w |
+bar line_deep 18 | R:w |
+bar line_deep 19 | R:w |
+bar line_deep 20 | R:w |
+bar line_deep 21 | D1:s@0.98 R:h. R:e. |
+bar line_deep 22 | R:w |
+bar line_deep 23 | R:w |
+bar line_deep 24 | D1:s@0.98 R:h. R:e. |
+
+voice line_sky inst=sky vel=0.68
+bar line_sky 1 | R:w |
+bar line_sky 2 | R:w |
+bar line_sky 3 | R:w |
+bar line_sky 4 | R:h R:s F#1:s@0.79 R:q. |
+bar line_sky 5 | R:w |
+bar line_sky 6 | R:w |
+bar line_sky 7 | R:w |
+bar line_sky 8 | R:w |
+bar line_sky 9 | R:w |
+bar line_sky 10 | R:w |
+bar line_sky 11 | R:w |
+bar line_sky 12 | R:h. R:s F#1:s@0.84 R:e |
+bar line_sky 13 | R:w |
+bar line_sky 14 | R:h F#1:s@0.91 R:q. R:s |
+bar line_sky 15 | R:w |
+bar line_sky 16 | R:h F#1:s@0.98 R:q. R:s |
+bar line_sky 17 | R:w |
+bar line_sky 18 | R:w |
+bar line_sky 19 | F#1:s@0.88 R:h. R:e. |
+bar line_sky 20 | R:w |
+bar line_sky 21 | R:w |
+bar line_sky 22 | R:q. F#1:s@0.98 R:h R:s |
+bar line_sky 23 | R:w |
+bar line_sky 24 | R:w |
+
+batch rooms=hall mics=near,mid,far

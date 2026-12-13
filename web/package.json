@@ -1,0 +1,23 @@
+{
+  "name": "ghall-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:assets": "node scripts/assets.mjs",
+    "build:wasm": "node scripts/wasm.mjs",
+    "dev": "pnpm run build:wasm && vite",
+    "typecheck": "tsc --noEmit",
+    "build": "pnpm run build:wasm && pnpm run typecheck && vite build",
+    "smoke": "node scripts/smoke.mjs",
+    "test:cinema": "node scripts/cinema-qa.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "~0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "~0.180.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.0"
+  }
+}

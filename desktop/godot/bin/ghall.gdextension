@@ -1,0 +1,10 @@
+[configuration]
+entry_symbol = "ghall_init"
+compatibility_minimum = "4.8"
+reloadable = false
+
+[libraries]
+windows.x86_64 = "res://bin/ghall_gd.dll"
+
+[dependencies]
+windows.x86_64 = { "res://bin/ghall_ffi.dll": "" }

@@ -1,0 +1,12 @@
+import os
+
+out = os.environ.get("GHALL_NATIVE_DIR", "D:/dev/ghall-desktop/native")
+os.makedirs(out, exist_ok=True)
+SConsignFile(os.path.join(out, ".sconsign.dblite"))
+ARGUMENTS["build_profile"] = File("build_profile.json").abspath
+cpp = os.environ.get("GODOT_CPP_DIR", "D:/dev/godot-cpp")
+env = SConscript(os.path.join(cpp, "SConstruct"), {"api_version": "4.8"})
+env.Append(CPPPATH=[Dir(".")])
+obj = env.SharedObject(os.path.join(out, "bridge" + env["suffix"]), "bridge.cpp")
+dll = env.SharedLibrary(os.path.join(out, "ghall_gd"), obj, SHLIBPREFIX="")
+Default(dll)

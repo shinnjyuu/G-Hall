@@ -1,0 +1,299 @@
+// 地狱铃声 · Abyssal Chimes    |    G-Hall original score
+// I  Stone (1–4)   II  Ascent (5–8)   III  The vault (9–14)   IV  Embers (15–16)
+// D Phrygian. A falling semitone, then a leap across the open fifth.
+ghall 1
+audio rate=48000 seed=3619 tail_ms=4000
+score bpm=92 meter=4/4 bars=16
+performance mode=live seed=8093 style=lyrical
+
+mat wood abs=0.12,0.18,0.28 scatter=0.15
+mat gold abs=0.18,0.29114,0.40 scatter=0.15
+room hall size=19.1,17.75,48.9 wall=gold floor=wood ceiling=gold visual=golden_hall_v1
+
+// The seat under the conductor's left hand is also the close-up camera reference.
+inst harp model=pluck pos=-2.62,1.845,-15.55 rot=171,0,0 pick=0.21 decay_s=2.65 damp=0.21 gain_db=-9 visual=concert_harp_v1
+inst shadow model=pluck pos=-4.84,1.845,-16.08 rot=155,0,0 pick=0.31 decay_s=2.18 damp=0.27 gain_db=-10 visual=concert_harp_v1
+inst bourdon model=bell pos=-0.82,2.365,-18.13 rot=176,0,0 mallet=0.57 decay_s=8.6 damp=0.22 inharm=0.24 gain_db=-3 visual=tubular_bells_v1
+inst tower model=bell pos=1.14,2.095,-18.06 rot=-173,0,0 mallet=0.69 decay_s=4.5 damp=0.32 inharm=0.42 gain_db=-8 visual=tubular_bells_v1
+inst primo model=bowed pos=-1.15,1.173,-12.5 rot=170,0,0 bow=0.152 pressure=0.54 decay_s=0.79 damp=0.29 gain_db=-17 visual=concert_cello_v1
+inst primo_b model=bowed pos=-2.51,1.173,-12.7 rot=161,0,0 bow=0.181 pressure=0.49 decay_s=0.83 damp=0.35 gain_db=-18 visual=concert_cello_v1
+inst secondo model=bowed pos=-3.91,1.245,-13.07 rot=153,0,0 bow=0.144 pressure=0.58 decay_s=0.73 damp=0.37 gain_db=-18 visual=concert_cello_v1
+inst secondo_b model=bowed pos=-5.24,1.245,-13.72 rot=143,0,0 bow=0.167 pressure=0.46 decay_s=0.91 damp=0.31 gain_db=-19 visual=concert_cello_v1
+inst cello model=bowed pos=1.19,1.445,-12.54 rot=-168,0,0 bow=0.172 pressure=0.53 decay_s=0.73 damp=0.34 gain_db=-16 visual=concert_cello_v1
+inst cello_b model=bowed pos=2.59,1.445,-12.73 rot=-160,0,0 bow=0.189 pressure=0.6 decay_s=0.79 damp=0.44 gain_db=-17 visual=concert_cello_v1
+inst basso model=bowed pos=4.03,1.645,-13.28 rot=-151,0,0 bow=0.21 pressure=0.57 decay_s=0.95 damp=0.46 gain_db=-14 visual=concert_cello_v1
+inst basso_b model=bowed pos=5.43,1.645,-13.93 rot=-139,0,0 bow=0.162 pressure=0.51 decay_s=0.99 damp=0.45 gain_db=-15 visual=concert_cello_v1
+inst mist model=flute pos=-0.59,1.935,-15.68 rot=173,0,0 breath=0.53 jet=0.205 decay_s=0.44 damp=0.32 gain_db=-13 visual=concert_flute_v1
+inst frost model=flute pos=1.74,1.935,-15.86 rot=-166,0,0 breath=0.36 jet=0.265 decay_s=0.52 damp=0.41 gain_db=-15 visual=concert_flute_v1
+mic near model=xy pos=0,1.86,-9.52 rot=0,0,0 visual=mic_xy_v1
+mic mid model=xy pos=0,1.74,-6.65 rot=0,0,0 visual=mic_xy_v1
+mic far model=xy pos=0,2.2,10.4 rot=0,0,0 visual=mic_xy_v1
+conductor maestro pos=0,0.645,-11.98 rot=180,0,0 visual=concert_conductor_v1
+player alice inst=harp visual=concert_harpist_v1
+player mira inst=shadow visual=concert_harpist_v1
+player elias inst=bourdon visual=concert_percussionist_v1
+player iris inst=tower visual=concert_percussionist_v1
+player lena inst=primo visual=concert_stringist_v1
+player vera inst=primo_b visual=concert_stringist_v1
+player remy inst=secondo visual=concert_stringist_v1
+player arden inst=secondo_b visual=concert_stringist_v1
+player noa inst=cello visual=concert_stringist_v1
+player ines inst=cello_b visual=concert_stringist_v1
+player felix inst=basso visual=concert_stringist_v1
+player robin inst=basso_b visual=concert_stringist_v1
+player clara inst=mist visual=concert_flutist_v1
+player mae inst=frost visual=concert_flutist_v1
+
+voice line_bourdon inst=bourdon vel=0.84
+bar line_bourdon 1 | D3:w@0.94 |
+bar line_bourdon 2 | R:w |
+bar line_bourdon 3 | R:w |
+bar line_bourdon 4 | A2:h. R:q |
+bar line_bourdon 5 | D3:w@0.57 |
+bar line_bourdon 6 | R:w |
+bar line_bourdon 7 | Bb2:w@0.6 |
+bar line_bourdon 8 | R:h A2:h@0.72 |
+bar line_bourdon 9 | D3:w@0.97 |
+bar line_bourdon 10 | Eb3:w@0.8 |
+bar line_bourdon 11 | Bb2:w |
+bar line_bourdon 12 | G2:w |
+bar line_bourdon 13 | D3:w@0.95 |
+bar line_bourdon 14 | R:h A2:h@0.92 |
+bar line_bourdon 15 | R:h D3:h@0.86 |
+bar line_bourdon 16 | R:w |
+
+voice line_tower inst=tower vel=0.57
+bar line_tower 1 | R:w |
+bar line_tower 2 | R:h. A4:q@0.34 |
+bar line_tower 3 | R:q Eb4:h.@0.42 |
+bar line_tower 4 | R:w |
+bar line_tower 5 | R:h. F4:q@0.4 |
+bar line_tower 6 | R:h G4:h@0.43 |
+bar line_tower 7 | R:q D4:h.@0.44 |
+bar line_tower 8 | Eb4:q R:h C#4:q |
+bar line_tower 9 | A4:h R:q D5:q |
+bar line_tower 10 | R:q Bb4:h G4:q |
+bar line_tower 11 | F4:h D5:h |
+bar line_tower 12 | R:q Bb4:q G4:h |
+bar line_tower 13 | A4:q F5:h D5:q |
+bar line_tower 14 | Eb5:q D5:q C#5:h@0.73 |
+bar line_tower 15 | D4:h@0.42 R:h |
+bar line_tower 16 | R:w |
+
+voice line_mist inst=mist vel=0.64
+bar line_mist 1 | R:h. A5:q@0.27 |
+bar line_mist 2 | Eb5:q.@0.46 D5:e@0.41 R:q A5:q@0.35 |
+bar line_mist 3 | Bb5:h@0.41 A5:q@0.36 F5:q@0.31 |
+bar line_mist 4 | Eb5:h@0.37 D5:q@0.27 R:q |
+bar line_mist 5 | R:q D5:h@0.44 A5:q@0.37 |
+bar line_mist 6 | G5:q Eb5:e D5:e C5:h@0.39 |
+bar line_mist 7 | R:h F5:q D5:q |
+bar line_mist 8 | Eb5:q. D5:e C#5:q@0.39 R:q |
+bar line_mist 9 | A5:h F5:q A5:e D6:e |
+bar line_mist 10 | Bb5:q A5:e G5:e Eb5:q G5:q |
+bar line_mist 11 | D6:q. C6:e Bb5:q F5:q |
+bar line_mist 12 | R:e G5:e A5:q Bb5:e A5:e G5:q |
+bar line_mist 13 | A5:q D6:q. C6:e A5:q |
+bar line_mist 14 | G5:e F5:e Eb5:q E5:e G5:e A5:q |
+bar line_mist 15 | F5:q@0.41 Eb5:e@0.38 D5:e@0.29 R:h |
+bar line_mist 16 | R:w |
+
+voice line_frost inst=frost vel=0.55
+bar line_frost 1 | R:w |
+bar line_frost 2 | R:h. F4:q@0.24 |
+bar line_frost 3 | G4:h@0.37 Bb4:h@0.41 |
+bar line_frost 4 | A4:h.@0.34 R:q |
+bar line_frost 5 | R:w |
+bar line_frost 6 | R:h C5:q Bb4:q |
+bar line_frost 7 | A4:h@0.33 R:q F5:q@0.34 |
+bar line_frost 8 | G5:q F5:q E5:h@0.42 |
+bar line_frost 9 | F5:h D5:q F5:q |
+bar line_frost 10 | G5:h Eb5:q Bb4:q |
+bar line_frost 11 | R:q F5:q Bb5:q A5:q |
+bar line_frost 12 | D5:q. Eb5:e D5:q Bb4:q |
+bar line_frost 13 | F5:q A5:h F5:q |
+bar line_frost 14 | Eb5:h C#5:q E5:q |
+bar line_frost 15 | D5:q@0.31 R:h. |
+bar line_frost 16 | R:w |
+
+voice line_primo inst=primo vel=0.8
+bar line_primo 1 | R:w |
+bar line_primo 2 | R:w |
+bar line_primo 3 | R:w |
+bar line_primo 4 | R:w |
+bar line_primo 5 | R:h A4:h@0.28 |
+bar line_primo 6 | Bb4:h@0.36 G4:h@0.4 |
+bar line_primo 7 | F4:q D5:h@0.44 C5:q@0.46 |
+bar line_primo 8 | Bb4:q. A4:e G4:q C#5:q@0.64 |
+bar line_primo 9 | D5:q.@0.87 Eb5:e D5:q A4:q |
+bar line_primo 10 | Bb4:q G5:h@0.83 F5:e Eb5:e |
+bar line_primo 11 | F5:q. D5:e A4:q Bb4:q |
+bar line_primo 12 | G4:e A4:e Bb4:q D5:q G5:q |
+bar line_primo 13 | A5:h@0.95 F5:q. D5:e |
+bar line_primo 14 | Eb5:q D5:e C5:e C#5:h@0.84 |
+bar line_primo 15 | D5:h@0.55 A4:q@0.29 R:q |
+bar line_primo 16 | R:w |
+
+voice line_primo_b inst=primo_b vel=0.73
+bar line_primo_b 1 | R:w |
+bar line_primo_b 2 | R:w |
+bar line_primo_b 3 | R:w |
+bar line_primo_b 4 | R:w |
+bar line_primo_b 5 | R:w |
+bar line_primo_b 6 | R:h G4:h@0.32 |
+bar line_primo_b 7 | F4:q@0.36 D5:h@0.4 C5:q@0.41 |
+bar line_primo_b 8 | Bb4:q A4:q G4:q E4:q |
+bar line_primo_b 9 | D5:q. Eb5:e D5:q A4:q |
+bar line_primo_b 10 | Bb4:q G5:h F5:e Eb5:e |
+bar line_primo_b 11 | F5:q. D5:e A4:q Bb4:q |
+bar line_primo_b 12 | G4:q Bb4:q D5:q Bb4:q |
+bar line_primo_b 13 | A5:h F5:q. D5:e |
+bar line_primo_b 14 | Eb5:q D5:e C5:e C#5:h |
+bar line_primo_b 15 | D5:q.@0.42 A4:e@0.3 R:h |
+bar line_primo_b 16 | R:w |
+
+voice line_secondo inst=secondo vel=0.68
+bar line_secondo 1 | R:w |
+bar line_secondo 2 | R:w |
+bar line_secondo 3 | R:h G3:h@0.25 |
+bar line_secondo 4 | F3:h@0.29 Eb3:q@0.27 R:q |
+bar line_secondo 5 | D4:w@0.35 |
+bar line_secondo 6 | Eb4:h@0.39 D4:q C4:q |
+bar line_secondo 7 | D4:h F4:h@0.41 |
+bar line_secondo 8 | G4:h E4:h@0.56 |
+bar line_secondo 9 | A4:q F4:h A4:q |
+bar line_secondo 10 | G4:h Bb4:q G4:q |
+bar line_secondo 11 | D4:q F4:q Bb4:h |
+bar line_secondo 12 | Bb4:h G4:q D4:q |
+bar line_secondo 13 | F4:h A4:q D5:q |
+bar line_secondo 14 | Bb4:q G4:q E4:h |
+bar line_secondo 15 | F4:h@0.46 D4:q@0.21 R:q |
+bar line_secondo 16 | R:w |
+
+voice line_secondo_b inst=secondo_b vel=0.62
+bar line_secondo_b 1 | R:w |
+bar line_secondo_b 2 | R:w |
+bar line_secondo_b 3 | R:w |
+bar line_secondo_b 4 | R:w |
+bar line_secondo_b 5 | R:h F3:h@0.32 |
+bar line_secondo_b 6 | G3:h@0.36 Bb3:h@0.4 |
+bar line_secondo_b 7 | A3:h D4:q F4:q |
+bar line_secondo_b 8 | Eb4:h C#4:h |
+bar line_secondo_b 9 | F4:q D4:q F4:h |
+bar line_secondo_b 10 | Eb4:h G4:q Bb3:q |
+bar line_secondo_b 11 | Bb3:q D4:q F4:h |
+bar line_secondo_b 12 | G4:h D4:h |
+bar line_secondo_b 13 | D4:q F4:q A4:h |
+bar line_secondo_b 14 | G4:h C#4:h |
+bar line_secondo_b 15 | D4:h@0.31 R:h |
+bar line_secondo_b 16 | R:w |
+
+voice line_cello inst=cello vel=0.7
+bar line_cello 1 | R:w |
+bar line_cello 2 | R:h D3:h@0.23 |
+bar line_cello 3 | Eb3:w@0.37 |
+bar line_cello 4 | D3:q@0.33 C3:q@0.27 A2:h@0.33 |
+bar line_cello 5 | D3:q@0.59 A2:e D3:e F3:q A3:q |
+bar line_cello 6 | Eb3:q Bb2:e Eb3:e G3:q Bb3:q |
+bar line_cello 7 | Bb2:q F3:e D3:e Bb2:q D3:q |
+bar line_cello 8 | G2:q D3:e G3:e A2:q E3:q |
+bar line_cello 9 | D3:q A3:e F3:e D3:q. A2:e |
+bar line_cello 10 | Eb3:q G3:e Bb3:e G3:q Bb2:q |
+bar line_cello 11 | Bb2:q F3:e Bb3:e D4:q F3:q |
+bar line_cello 12 | G2:q D3:e G3:e Bb3:q A3:e G3:e |
+bar line_cello 13 | D3:e A3:e D4:q A3:e F3:e D3:q |
+bar line_cello 14 | Eb3:q G3:q A3:e G3:e E3:q |
+bar line_cello 15 | D3:h@0.43 R:h |
+bar line_cello 16 | R:w |
+
+voice line_cello_b inst=cello_b vel=0.61
+bar line_cello_b 1 | R:w |
+bar line_cello_b 2 | R:w |
+bar line_cello_b 3 | R:h Bb2:h@0.25 |
+bar line_cello_b 4 | A2:h@0.31 R:h |
+bar line_cello_b 5 | D3:h@0.42 F3:q A2:q |
+bar line_cello_b 6 | Eb3:h@0.51 C3:h |
+bar line_cello_b 7 | Bb2:h D3:h |
+bar line_cello_b 8 | Eb3:q. D3:e C#3:h |
+bar line_cello_b 9 | A2:q. D3:e A2:h |
+bar line_cello_b 10 | Bb2:h G2:q Bb2:q |
+bar line_cello_b 11 | F3:h D3:q Bb2:q |
+bar line_cello_b 12 | G2:h D3:h |
+bar line_cello_b 13 | D3:h F3:q A3:q |
+bar line_cello_b 14 | Bb2:q G2:q A2:h |
+bar line_cello_b 15 | A2:h@0.36 R:h |
+bar line_cello_b 16 | R:w |
+
+voice line_basso inst=basso vel=0.68
+bar line_basso 1 | R:q D2:h.@0.33 |
+bar line_basso 2 | D2:w@0.4 |
+bar line_basso 3 | Eb2:h.@0.41 Bb1:q@0.35 |
+bar line_basso 4 | D2:h@0.37 A1:h@0.38 |
+bar line_basso 5 | D2:h@0.56 A1:q D2:q |
+bar line_basso 6 | Eb2:h@0.53 Bb1:h |
+bar line_basso 7 | Bb1:h F2:h |
+bar line_basso 8 | G1:h A1:q. A1:e |
+bar line_basso 9 | D2:q A1:q D2:h |
+bar line_basso 10 | Eb2:h Bb1:q G1:q |
+bar line_basso 11 | Bb1:q F2:q Bb1:h |
+bar line_basso 12 | G1:h D2:q G2:q |
+bar line_basso 13 | D2:q. D2:e A1:q D2:q |
+bar line_basso 14 | Eb2:h A1:h@0.8 |
+bar line_basso 15 | D2:h.@0.43 R:q |
+bar line_basso 16 | R:w |
+
+voice line_basso_b inst=basso_b vel=0.63
+bar line_basso_b 1 | R:h D2:h@0.19 |
+bar line_basso_b 2 | A1:w@0.28 |
+bar line_basso_b 3 | Bb1:h@0.32 Eb2:h@0.29 |
+bar line_basso_b 4 | A1:h.@0.35 R:q |
+bar line_basso_b 5 | D2:w@0.46 |
+bar line_basso_b 6 | Eb2:w@0.43 |
+bar line_basso_b 7 | Bb1:w@0.52 |
+bar line_basso_b 8 | G1:h A1:h |
+bar line_basso_b 9 | D2:w |
+bar line_basso_b 10 | Eb2:h Bb1:h |
+bar line_basso_b 11 | Bb1:w |
+bar line_basso_b 12 | G1:h G2:h |
+bar line_basso_b 13 | D2:h A1:h |
+bar line_basso_b 14 | Eb2:q G1:q A1:h |
+bar line_basso_b 15 | D2:q@0.3 R:h. |
+bar line_basso_b 16 | R:w |
+
+voice line_harp inst=harp vel=0.67
+bar line_harp 1 | R:w |
+bar line_harp 2 | R:w |
+bar line_harp 3 | R:w |
+bar line_harp 4 | R:h. A3:e@0.31 Eb4:e@0.37 |
+bar line_harp 5 | D3:e A3:e D4:e F4:e A4:q F4:e D4:e |
+bar line_harp 6 | Eb3:e Bb3:e Eb4:e G4:e Bb4:q G4:e D4:e |
+bar line_harp 7 | Bb2:e F3:e D4:e F4:e Bb4:q A4:e F4:e |
+bar line_harp 8 | G3:e Bb3:e D4:e Eb4:e A3:e C#4:e E4:e A4:e |
+bar line_harp 9 | D3:e A3:e D4:e F4:e A4:e D5:e A4:e F4:e |
+bar line_harp 10 | Eb3:e Bb3:e Eb4:e G4:e Bb4:e D5:e Bb4:e G4:e |
+bar line_harp 11 | Bb2:e F3:e Bb3:e D4:e F4:e Bb4:e D5:e F5:e |
+bar line_harp 12 | G3:e D4:e G4:e Bb4:e D5:e Bb4:e G4:e D4:e |
+bar line_harp 13 | D3:e F3:e A3:e D4:e F4:e A4:e D5:e F5:e |
+bar line_harp 14 | Eb3:e Bb3:e Eb4:e G4:e A3:e E4:e A4:e C#5:e |
+bar line_harp 15 | [D4,F4,A4]:h@0.5 R:q D4:q@0.23 |
+bar line_harp 16 | R:w |
+
+voice line_shadow inst=shadow vel=0.54
+bar line_shadow 1 | R:w |
+bar line_shadow 2 | R:w |
+bar line_shadow 3 | R:w |
+bar line_shadow 4 | R:w |
+bar line_shadow 5 | R:e D4:e F4:q R:e A3:e D4:q |
+bar line_shadow 6 | R:e G3:e Bb3:q R:e Eb4:e G4:q |
+bar line_shadow 7 | R:e D3:e F3:e Bb3:e R:q D4:q |
+bar line_shadow 8 | Bb2:q G3:q A2:e E3:e C#4:q |
+bar line_shadow 9 | A2:e D3:e F3:q [D4,F4,A4]:q A3:q |
+bar line_shadow 10 | Bb2:e Eb3:e G3:q [Eb4,G4,Bb4]:q G3:q |
+bar line_shadow 11 | F3:q D4:e F4:e Bb4:q D4:q |
+bar line_shadow 12 | D3:e G3:e Bb3:q [G3,Bb3,D4]:h |
+bar line_shadow 13 | [D3,F3,A3]:q D4:e F4:e D5:q A4:q |
+bar line_shadow 14 | [Eb3,G3,Bb3]:h [A2,E3,A3]:h |
+bar line_shadow 15 | D3:q@0.42 A3:q@0.28 R:h |
+bar line_shadow 16 | R:w |
+
+batch rooms=hall mics=near,mid,far

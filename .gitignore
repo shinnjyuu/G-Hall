@@ -1,0 +1,17 @@
+target/
+*.wav
+renders/
+node_modules/
+dist/
+.vite/
+*.log
+web/public/wasm/ghall_wasm.wasm
+web/public/assets/*.glb
+assets/blender/*.blend*
+assets/blender/__pycache__/
+.godot/
+desktop/godot/bin/*.dll
+desktop/godot/content/
+native/ghall-gd/.sconsign*
+native/ghall-gd/*.o
+*.dll.a

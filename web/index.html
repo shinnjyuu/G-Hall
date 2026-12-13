@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#111112" />
+    <link rel="icon" href="./lyre.svg" />
+    <title>G-Hall · 项目大厅</title>
+  </head>
+  <body>
+    <input id="file" type="file" accept=".ghall" hidden />
+    <main id="hub">
+      <header class="mast">
+        <div class="wrap">
+          <h1><img src="./lyre.svg" width="33" height="36" alt="" />G-Hall</h1>
+          <span class="divider"></span><span class="brand-caption">声学音乐厅</span>
+          <button id="guide"><i data-i="spark"></i>AI 创作指南</button>
+        </div>
+      </header>
+      <div class="wrap content">
+        <div class="heading">
+          <h2>项目大厅</h2>
+          <div class="actions">
+            <button class="outline" id="import"><i data-i="upload"></i>导入项目</button>
+            <button class="gold" id="new"><i data-i="plus"></i>新建项目</button>
+          </div>
+        </div>
+        <div id="features"></div>
+        <div class="library-head">
+          <h3>我的项目</h3>
+          <span id="count"></span><span class="rule"></span><small>保存在此浏览器</small>
+        </div>
+        <div id="library"></div>
+        <button class="drop" id="browse">
+          <span class="file-mark"><i data-i="file"></i></span>
+          <span
+            ><strong>拖入 .ghall 文件，或<span>选择文件</span></strong
+            ><small>直接打开 AI 创作或朋友分享的项目</small></span
+          >
+        </button>
+      </div>
+    </main>
+    <section id="player" hidden>
+      <div id="stage"></div>
+      <div id="vignette"></div>
+      <header class="overlay top">
+        <div class="glass">
+          <button id="home" title="返回项目大厅" aria-label="返回项目大厅"><i data-i="arr"></i></button>
+          <span class="divider"></span
+          ><label class="pick"
+            ><select id="switch" aria-label="切换项目"></select
+            ><i data-i="down"></i
+          ></label>
+        </div>
+        <div class="glass">
+          <button id="code"><i data-i="spark"></i>AI 源码</button><span class="divider"></span>
+          <button id="more" title="项目操作" aria-label="项目操作"><i data-i="more"></i></button>
+        </div>
+      </header>
+      <div id="plan-tip" class="overlay" hidden>拖动乐器或麦克风标签调整位置，松开后自动保存</div>
+      <footer class="glass overlay" id="transport">
+        <button id="play" class="gold" title="播放 / 暂停（空格）" aria-label="播放">
+          <i data-i="play"></i>
+        </button>
+        <button id="loop" title="循环播放" aria-label="循环播放" aria-pressed="true">
+          <i data-i="loop"></i>
+        </button>
+        <div id="clock">
+          <time id="elapsed">00:00</time>
+          <div id="track"><b></b></div>
+          <time id="total">00:10</time>
+        </div>
+        <span class="divider"></span>
+        <label class="pick" id="lens"
+          ><i data-i="camera"></i
+          ><select id="mode" aria-label="镜头模式">
+            <option value="fixed">固定机位</option>
+            <option value="film">电影运镜</option>
+            <option value="plan">编排俯视</option></select
+          ><i data-i="down"></i
+        ></label>
+        <label class="pick" id="choose"
+          ><select id="angle" aria-label="选择机位或运镜"></select
+          ><i data-i="down"></i
+        ></label>
+        <span class="divider"></span>
+        <label class="pick"
+          ><i data-i="ear"></i
+          ><select id="listen" aria-label="听音位"></select
+          ><i data-i="down"></i
+        ></label>
+        <button id="rays" aria-pressed="false" title="显示声线" aria-label="显示声线">
+          <i data-i="ray"></i>
+        </button>
+        <button id="clean" title="隐藏界面（H 键恢复）" aria-label="隐藏界面"><i data-i="focus"></i></button>
+      </footer>
+      <aside id="drawer" class="overlay" hidden>
+        <div class="drawer-title">
+          <h2><i data-i="spark"></i>AI 源码</h2>
+          <button id="close" aria-label="收起源码"><i data-i="close"></i></button>
+        </div>
+        <div class="actions">
+          <button class="outline" id="copy"><i data-i="copy"></i>复制给 AI</button>
+          <button class="outline" id="export"><i data-i="save"></i>导出 .ghall</button>
+        </div>
+        <div class="source">
+          <pre id="numbers" aria-hidden="true"></pre>
+          <textarea id="text" wrap="off" spellcheck="false" aria-label=".ghall 源码"></textarea>
+        </div>
+        <output id="diagnostic"></output>
+        <div class="actions">
+          <button id="revert">撤销编辑</button
+          ><button class="gold" id="apply"><i data-i="check"></i>应用源码</button>
+        </div>
+        <details id="advanced">
+          <summary>专业微调与声场监测</summary>
+          <div id="meters"><output id="pose"></output><output id="levels"></output></div>
+          <label class="row">房间<select id="rooms"></select></label>
+          <label class="row">对象<select id="object"></select></label>
+          <div id="params"></div>
+          <div class="actions">
+            <button class="outline" id="pluck"><i data-i="note"></i>拨弦试音</button>
+            <button id="store-a">存 A</button><button id="store-b">存 B</button>
+            <button id="blind">盲听</button>
+          </div>
+        </details>
+      </aside>
+      <div id="compare" class="overlay" hidden>
+        <i data-i="ear"></i>
+        <h3>盲听对比</h3>
+        <div class="actions">
+          <button class="outline" id="a">A</button><button class="outline" id="b">B</button
+          ><button id="answer">揭晓</button>
+        </div>
+      </div>
+      <div id="loading" hidden>正在布置现场…</div>
+    </section>
+    <div id="menu" hidden></div>
+    <dialog id="dialog">
+      <form id="dialog-form">
+        <div class="drawer-title">
+          <h3 id="dialog-title"></h3>
+          <button id="cancel" type="button" aria-label="关闭"><i data-i="close"></i></button>
+        </div>
+        <div id="dialog-body"></div>
+        <div class="actions"><button class="gold" id="confirm">确认</button></div>
+      </form>
+    </dialog>
+    <div id="drag-cover" hidden>松开以导入 .ghall 项目</div>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

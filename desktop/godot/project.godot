@@ -1,0 +1,33 @@
+; G-Hall native theatre. Use scripts/build-desktop.ps1 before first launch.
+config_version=5
+
+[application]
+config/name="G-Hall"
+run/main_scene="res://app.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[audio]
+driver/mix_rate=48000
+driver/output_latency=15
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[importer_defaults]
+scene={
+"meshes/force_disable_compression": true
+}
+
+[rendering]
+renderer/rendering_method="forward_plus"
+rendering_device/driver.windows="vulkan"
+lights_and_shadows/use_physical_light_units=true
+anti_aliasing/quality/msaa_3d=3
+anti_aliasing/quality/use_debanding=true
+anti_aliasing/quality/use_taa=false
+anti_aliasing/quality/screen_space_roughness_limiter/enabled=true
+lights_and_shadows/positional_shadow/atlas_size=4096
+textures/default_filters/anisotropic_filtering_level=4

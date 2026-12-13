@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://concert.gd" id="1_concert"]
+[ext_resource type="Shader" path="res://vignette.gdshader" id="2_lens"]
+
+[ext_resource type="Script" path="res://transport.gd" id="3_transport"]
+
+[sub_resource type="ShaderMaterial" id="Lens"]
+shader = ExtResource("2_lens")
+
+[node name="Concert" type="Node3D"]
+script = ExtResource("1_concert")
+
+[node name="Camera" type="Camera3D" parent="."]
+current = true
+near = 0.025
+far = 80.0
+
+[node name="Venue" type="Node3D" parent="."]
+
+[node name="Room" type="WorldEnvironment" parent="."]
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+script = ExtResource("3_transport")
+
+[node name="Film" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="Falloff" type="ColorRect" parent="Film"]
+material = SubResource("Lens")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
